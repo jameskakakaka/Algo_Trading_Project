@@ -127,6 +127,8 @@ test_stream_offline_parity_and_warmup (test_research.ResearchTests.test_stream_o
 test_legacy_imports_have_no_network_or_dependencies (test_safety.SafetyTests.test_legacy_imports_have_no_network_or_dependencies) ... ok
 test_legacy_network_optin_required (test_safety.SafetyTests.test_legacy_network_optin_required) ... ok
 test_old_bot_cannot_activate_or_load_pickle (test_safety.SafetyTests.test_old_bot_cannot_activate_or_load_pickle) ... ok
+test_unverified_compose_demo_cannot_define_runnable_services (test_security_configuration.SecurityConfigurationTests.test_unverified_compose_demo_cannot_define_runnable_services) ... ok
+test_workflow_actions_require_official_sources_and_full_commit_pins (test_security_configuration.SecurityConfigurationTests.test_workflow_actions_require_official_sources_and_full_commit_pins) ... ok
 test_abrupt_exit_before_publication_after_sync_and_partial_deletion (test_sstable_compaction.SSTableCompactionTests.test_abrupt_exit_before_publication_after_sync_and_partial_deletion) ... ok
 test_collision_never_overwrites_or_retries (test_sstable_compaction.SSTableCompactionTests.test_collision_never_overwrites_or_retries) ... ok
 test_empty_tables_noop (test_sstable_compaction.SSTableCompactionTests.test_empty_tables_noop) ... ok
@@ -174,6 +176,6 @@ test_terminated_corruption_is_never_a_torn_tail (test_wal_recovery.WALRecoveryTe
 test_unterminated_tail_is_removed_before_next_append (test_wal_recovery.WALRecoveryTests.test_unterminated_tail_is_removed_before_next_append) ... ok
 
 ----------------------------------------------------------------------
-Ran 174 tests in 25.833s
+Ran 176 tests in 39.523s
 
 OK (skipped=2)

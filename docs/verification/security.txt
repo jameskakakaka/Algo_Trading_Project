@@ -1,9 +1,9 @@
 {
-  "current_files_scanned": 89,
-  "unique_git_blobs_scanned": 70,
+  "current_files_scanned": 90,
+  "unique_git_blobs_scanned": 126,
   "git_history": {
     "status": "COMPLETED",
-    "head": "fc41e94b01b697425469e724d0672b0893db16df"
+    "head": "327060c74b3cda3f69d683f834c805e7b9c5bf33"
   },
   "security_clearance": "INCOMPLETE: heuristic scan; owner review required",
   "findings": [
@@ -14,6 +14,16 @@
     },
     {
       "location": "tools/security_audit.py",
+      "category": "personal_path",
+      "line": 16
+    },
+    {
+      "location": "git:89d124a5517c:tools/security_audit.py",
+      "category": "personal_path",
+      "line": 16
+    },
+    {
+      "location": "git:89d124a5517c:tools/security_audit.py",
       "category": "personal_path",
       "line": 16
     }
